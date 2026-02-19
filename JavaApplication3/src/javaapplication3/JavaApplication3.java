@@ -1,20 +1,24 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
- */
+
 package javaapplication3;
 
-/**
- *
- * @author Purushan Pillay
- */
+
 public class JavaApplication3 {
 
-    /**
-     * @param args the command line arguments
-     */
+   
     public static void main(String[] args) {
-        // TODO code application logic here
+     
+    boolean Truth = true;
+    int myNum = 9 ;
+    //int sum = Truth + myNum 
+     
+    System.out.println("This is a java project");
+    System.out.print("My name is Purushan");
+    //This is a invoice 
+    //ID    |Age    |Name   |Gender
+    //1062  |23     |James  |Male
+    
+    System.out.println("This is the first project that i am doing at emeris ");
+    
     }
     
 }
